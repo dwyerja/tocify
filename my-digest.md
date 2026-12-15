@@ -17,11 +17,9 @@ Anything between these arrow marks is a note to you. It is ignored and never sho
 Write 3 to 5 sentences: what you study, in whom, with what methods, and what kinds of
 papers you most want to see. Plain language is fine. For example:
 
-I'm interested in the pathophysiology of premenstrual dysphoric disorder, and how neurosteroids can be used to treat PMDD, anxiety disorders, and other mental health conditions. I'm interested in psychopharmacology, the mechanism of action behind psychoactive compounds and medications, the molecular and biological mechanisms of mental disorders, as well as the neural correlates of consciousness. I'm also interested in hearing about new mental health medications, specifically those similar in action to ketamine. 
-
 Delete the line below and write yours in its place.
 -->
-Replace this paragraph with 3 to 5 sentences describing your research.
+I'm interested in the pathophysiology of premenstrual dysphoric disorder, and how neurosteroids can be used to treat PMDD, anxiety disorders, and other mental health conditions. I'm interested in psychopharmacology, the mechanism of action behind psychoactive compounds and medications, the molecular and biological mechanisms of mental disorders, as well as the neural correlates of consciousness. I'm also interested in hearing about new mental health medications, specifically those similar in action to ketamine. 
 
 ## Journals
 
