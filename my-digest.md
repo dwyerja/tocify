@@ -17,10 +17,7 @@ Anything between these arrow marks is a note to you. It is ignored and never sho
 Write 3 to 5 sentences: what you study, in whom, with what methods, and what kinds of
 papers you most want to see. Plain language is fine. For example:
 
-  I study how sleep and daily stress relate to mood in adolescents with depression,
-  using smartphone surveys several times a day and wearable sleep tracking. I am most
-  interested in longitudinal and intervention studies, and in statistical methods for
-  intensive repeated measures. I care less about adult samples and imaging-only work.
+I'm interested in the pathophysiology of premenstrual dysphoric disorder, and how neurosteroids can be used to treat PMDD, anxiety disorders, and other mental health conditions. I'm interested in psychopharmacology, the mechanism of action behind psychoactive compounds and medications, the molecular and biological mechanisms of mental disorders, as well as the neural correlates of consciousness. I'm also interested in hearing about new mental health medications, specifically those similar in action to ketamine. 
 
 Delete the line below and write yours in its place.
 -->
@@ -32,4 +29,7 @@ Replace this paragraph with 3 to 5 sentences describing your research.
 Your highest-priority journals, one per line. Full names are fine. Spelling matters:
 each one is looked up in PubMed. Delete the example line below.
 -->
-- Replace with a journal name
+- Translational Psychiatry
+- Psychoneuroendocrinology
+- Biological Psychiatry
+- Neuropsychopharmacology 
